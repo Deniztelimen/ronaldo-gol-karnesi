@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-18",
-  "lastGoalDate": "2026-12-17",
+  "asOf": "2026-12-19",
+  "lastGoalDate": "2026-12-19",
   "milestoneTarget": 1000,
   "clubs": [
     {
@@ -54,7 +54,7 @@
     {
       "id": "alnassr",
       "apps": 155,
-      "goals": 144,
+      "goals": 145,
       "assists": 23,
       "approx": true,
       "live": true,
