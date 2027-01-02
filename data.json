@@ -1,5 +1,5 @@
 {
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "lastGoalDate": "2026-12-19",
   "milestoneTarget": 1000,
   "clubs": [
@@ -53,7 +53,7 @@
     },
     {
       "id": "alnassr",
-      "apps": 155,
+      "apps": 156,
       "goals": 145,
       "assists": 23,
       "approx": true,
